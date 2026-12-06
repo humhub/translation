@@ -94,8 +94,9 @@
     border-top:1px solid #ddd;
 }
 
-#translation-editor-translations .form-search {
+#translation-editor-translations .search-field {
     width: 310px;
+    max-width: 100%;
 }
 
 @media screen and (max-width: 768px) {

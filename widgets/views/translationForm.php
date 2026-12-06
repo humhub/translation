@@ -94,12 +94,14 @@ $canManage = $model->canManage();
             <?php else: ?>
 
                 <div class="clearfix">
-                    <p class="float-start">
+                    <div class="float-start search-field mb-3">
+                        <i class="ti ti-search search-field-icon" aria-hidden="true"></i>
                         <?= Html::textInput('search', null, [
-                            'class' => 'form-control form-search',
+                            'class' => 'form-control search-field-input',
                             'placeholder' => Yii::t('TranslationModule.base', 'Search'),
+                            'aria-label' => Yii::t('TranslationModule.base', 'Search'),
                             'data-action-keydown' => 'search']) ?>
-                    </p>
+                    </div>
                 </div>
 
                 <p class="clearfix" style="margin-bottom:0">
