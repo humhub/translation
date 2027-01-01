@@ -15,7 +15,7 @@ class MessageFileNameValidator extends Validator
 
     public function validateAttribute($model, $attribute)
     {
-        $fileName = $model->$attribute;
+        $fileName = $model->{$attribute};
 
         if (in_array($fileName, static::FILE_FILTER)) {
             $model->addError($attribute, 'Invalid file name');

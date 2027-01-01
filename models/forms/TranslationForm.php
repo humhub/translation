@@ -146,8 +146,8 @@ class TranslationForm extends Model implements TranslationFileIF
 
         // Ignore non-string input (e.g. `language[]=x`), which would otherwise cause a TypeError
         foreach (['language', 'moduleId', 'file'] as $attribute) {
-            if (!is_scalar($this->$attribute)) {
-                $this->$attribute = $attribute === 'moduleId' ? BasePath::CORE_MODULE_ID : null;
+            if (!is_scalar($this->{$attribute})) {
+                $this->{$attribute} = $attribute === 'moduleId' ? BasePath::CORE_MODULE_ID : null;
             }
         }
 
